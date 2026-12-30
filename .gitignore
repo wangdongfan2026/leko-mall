@@ -1,0 +1,39 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+*.p12
+*.jks
+*.key
+*.pem
+
+# Local development tools
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# Build outputs and dependency caches
+target/
+build/
+.gradle/
+node_modules/
+dist/
+coverage/
+.vite/
+__pycache__/
+.venv/
+
+# Local datasets, state and container volumes
+/deploy/**/volumes/
+/deploy/**/data/
+/jobs/**/checkpoints/
+/jobs/**/savepoints/
+/jobs/**/warehouse/
+/samples/generated/

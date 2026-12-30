@@ -12,7 +12,28 @@ LekoMall · 乐可商城 好物，好运，好生活。
 
 ![LekoMall 目标架构](docs/figures/01-architecture.png)
 
+## 项目目录
+
+目前已完成设计文档和目录骨架。构建文件和业务代码将在后续阶段添加。
+
+| 目录 | 用途 |
+| --- | --- |
+| [server](server/) | Java 后端，按启动装配、基础平台、商品、交易和经营分析划分 |
+| [web](web/) | 买家商城、商家工作台、平台运营和经营大屏 |
+| [contracts](contracts/) | HTTP 接口与版本化事件定义 |
+| [jobs](jobs/) | 模拟数据生成、采集、实时计算与离线数仓 |
+| [deploy](deploy/) | 基础、实时和离线开发环境 |
+| [docs](docs/) | 架构文档、设计图和开发进度 |
+| [samples](samples/) | 可复算的模拟事件与预期结果 |
+
 ## 在新电脑上继续
+
+在个人开发目录下执行以下命令。
+
+```shell
+git clone https://github.com/wangdongfan2026/leko-mall.git
+cd leko-mall
+```
 
 克隆仓库后，在 Codex 中打开项目根目录，先读设计稿第 2 页和开发进度。当前尚未搭建运行环境或实现业务功能。准备好开始时，可以将下面这段话发给 Codex。
 
