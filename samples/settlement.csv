@@ -1,0 +1,9 @@
+step,action,ref,order_no,rate_bps,paid_total_cent,refund_total_cent,net_cent,commission_total_cent,merchant_total_cent,commission_delta_cent,merchant_delta_cent,settled_total_cent,balance_cent
+1,payment,P01,O01,500,100000,0,100000,5000,95000,5000,95000,0,95000
+2,payment_replay,P01,O01,500,100000,0,100000,5000,95000,0,0,0,95000
+3,price_refund,R01,O01,500,100000,30000,70000,3500,66500,-1500,-28500,0,66500
+4,settle,S01-A,O01,500,100000,30000,70000,3500,66500,0,0,66500,0
+5,settle_replay,S01-A,O01,500,100000,30000,70000,3500,66500,0,0,66500,0
+6,exception_refund,R02,O01,500,100000,40000,60000,3000,57000,-500,-9500,66500,-9500
+7,refund_replay,R02,O01,500,100000,40000,60000,3000,57000,0,0,66500,-9500
+8,remaining_refund,R03,O01,500,100000,100000,0,0,0,-3000,-57000,66500,-66500
